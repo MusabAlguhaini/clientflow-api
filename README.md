@@ -19,7 +19,7 @@ Each user registers, adds their clients, and tracks tasks per client with status
 ## Quick start
 
 ```bash
-git clone <this-repo-url> && cd clientflow-api
+git clone [(https://github.com/MusabAlguhaini/clientflow-api)] && cd clientflow-api
 python -m venv .venv && source .venv/bin/activate   # Windows: .venv\Scripts\activate
 pip install -r requirements-dev.txt
 cp .env.example .env                                  # set SECRET_KEY
